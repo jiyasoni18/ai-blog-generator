@@ -6,9 +6,7 @@
 
 ## 🔄 Workflow
 
-![Workflow](docs/workflow.png)
 
-```
 User sends niche via Telegram
          │
          ▼
