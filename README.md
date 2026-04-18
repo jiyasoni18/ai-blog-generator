@@ -6,6 +6,7 @@
 
 ## 🔄 Workflow
 
+```
 
 User sends niche via Telegram
          │
